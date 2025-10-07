@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+
+# Dist / compiled files
+dist/
+
+.env
+
+# Logs
+*.log
+
+# VSCode settings 
+.vscode/
+
+# Sistema operativo
+.DS_Store
